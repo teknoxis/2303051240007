@@ -1,6 +1,6 @@
 const express = require('express');
 const axios = require('axios');
-const Log = require('./middleware/logger');
+const Log = require('./logging-middleware/logger');
 const { getAuthToken, BASE_URL } = require('./auth');
 
 const app = express();
